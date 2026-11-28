@@ -28,5 +28,5 @@ In scope:
 Out of scope:
 
 - Findings that require pre-existing root / debug access to the Android device.
-- Issues against the `api-proxy` backend — report those in the [`api-proxy`](https://github.com/Stoganet/api-proxy) repo.
+- Issues against the stoganet backend — report those in the [`stoganet`](https://github.com/stoganet/stoganet) repo.
 - Denial of service against a single user-controlled installation.
